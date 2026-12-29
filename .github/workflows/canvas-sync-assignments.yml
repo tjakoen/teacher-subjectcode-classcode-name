@@ -11,7 +11,7 @@ name: Canvas assignment sync
 # Points Possible only unless you opt in with the desc/submit/rename toggles.
 #
 # Set these as repo/org secrets (Settings > Secrets and variables > Actions):
-#   CANVAS_BASE_URL   e.g. https://hau.instructure.com
+#   CANVAS_BASE_URL   e.g. https://your-school.instructure.com
 #   CANVAS_TOKEN      a Canvas access token (assignment-write) for the instructor
 on:
   workflow_dispatch:

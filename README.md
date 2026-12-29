@@ -1,6 +1,6 @@
 # 🎛️ Teacher repo - instructor control center
 
-[![Made with Claude](https://img.shields.io/badge/Made_with-Claude-D97757?logo=anthropic&logoColor=white)](https://tjakoen.github.io/notes/ten-times-zero)
+[![Made with Claude](https://img.shields.io/badge/Made_with-Claude-D97757?logo=anthropic&logoColor=white)](https://portfolio.tjakoen.com/notes/ten-times-zero)
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache_2.0-2ea44f)](LICENSE)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
@@ -49,4 +49,4 @@ is fixed to this repo's class.
 Example: publish folder content/m1-intro/.
 
 ---
-🎓 **Built on the [GitHub-Native Course Platform](https://github.com/tjakoen/github-native-course-platform), created by [tjakoen](https://github.com/tjakoen) with Claude.** Free to adopt under Apache-2.0; the NOTICE attribution to the original author must be kept. [How the platform uses AI →](https://tjakoen.github.io/notes/ten-times-zero)
+🎓 **Built on the [GitHub-Native Course Platform](https://github.com/tjakoen/github-native-course-platform), created by [tjakoen](https://github.com/tjakoen) with Claude.** Free to adopt under Apache-2.0; the NOTICE attribution to the original author must be kept. [How the platform uses AI →](https://portfolio.tjakoen.com/notes/ten-times-zero)

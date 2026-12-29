@@ -31,7 +31,7 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname } from "node:path";
 import {
   parseCsv, csvField, makeIdResolver, loadPolicy, loadGradebook, consolidate,
-  matchGroups, pointsFor, normNum, normEmail,
+  matchGroups, pointsFor, 
 } from "./lib/gradebook.mjs";
 
 // ---- args ----------------------------------------------------------------

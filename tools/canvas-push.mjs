@@ -10,7 +10,7 @@
 // reconciles the roster (no grade plan at all).
 //
 // Auth (never commit these):
-//   CANVAS_BASE_URL   e.g. https://hau.instructure.com
+//   CANVAS_BASE_URL   e.g. https://your-school.instructure.com
 //   CANVAS_TOKEN      a Canvas access token with grade-write rights
 //
 // Usage:

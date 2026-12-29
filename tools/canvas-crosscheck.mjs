@@ -13,7 +13,7 @@
 //   4. Agreement  - where both sides have a grade, do the points agree?
 //
 // Auth (never commit these; the workflow injects them):
-//   CANVAS_BASE_URL   e.g. https://hau.instructure.com
+//   CANVAS_BASE_URL   e.g. https://your-school.instructure.com
 //   CANVAS_TOKEN      a Canvas access token (read is enough)
 //   CANVAS_COURSE_ID  baked into the workflow env (this section's course)
 //

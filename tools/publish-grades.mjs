@@ -235,7 +235,7 @@ function pushWorkspaceGrades(ws, studentRows) {
   quiet(`git -C ${dir} add -A grades GRADES.md`);
   // FEEDBACK.md may have never existed in this workspace (no feedback yet);
   // git add fails on a pathspec that matches neither worktree nor index.
-  try { quiet(`git -C ${dir} add -A FEEDBACK.md`); } catch {}
+  try { quiet(`git -C ${dir} add -A FEEDBACK.md`); } catch { /* no FEEDBACK.md to stage */ }
   if (!sh(`git -C ${dir} diff --cached --name-only`)) {
     console.log(`  no changes for ${ws}`);
     return;

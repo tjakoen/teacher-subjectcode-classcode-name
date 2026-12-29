@@ -32,7 +32,7 @@
 //     dropbox that nobody grades.
 //
 // Auth (never commit these):
-//   CANVAS_BASE_URL   e.g. https://hau.instructure.com
+//   CANVAS_BASE_URL   e.g. https://your-school.instructure.com
 //   CANVAS_TOKEN      a Canvas access token with assignment-write rights
 //
 // Env baked into the section workflow (override with the matching flag):
